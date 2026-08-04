@@ -1,4 +1,4 @@
-# TCS NQT Preparation Kit - Topic-Wise Question Bank
+# TCS NQT Preparation Kit - Topic-Wise Question Bank  (hope this will help you all)
 
 Welcome to your offline **TCS NQT Question Repository**. All questions, solutions, formulas, pseudocode, and coding solutions are organized by topic.
 
