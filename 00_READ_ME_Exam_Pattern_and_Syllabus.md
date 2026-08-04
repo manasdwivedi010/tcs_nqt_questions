@@ -15,6 +15,7 @@ Welcome to your offline **TCS NQT Question Repository**. All questions, solution
 | [`04_Programming_Logic_and_Pseudocode.md`](file:///C:/Users/Lenovo/Desktop/TCS_NQT_Questions_Topicwise/04_Programming_Logic_and_Pseudocode.md) | C pointers, static scope, recursion, bitwise, data structures |
 | [`05_Hands_On_Coding_Questions.md`](file:///C:/Users/Lenovo/Desktop/TCS_NQT_Questions_Topicwise/05_Hands_On_Coding_Questions.md) | Foundation & Advanced coding problems with Python, C++, Java solutions |
 | [`06_TCS_NQT_Top_50_Quick_Formula_CheatSheet.md`](file:///C:/Users/Lenovo/Desktop/TCS_NQT_Questions_Topicwise/06_TCS_NQT_Top_50_Quick_Formula_CheatSheet.md) | Quick revision formula sheet for Quant & Logic |
+| [`07_LeetCode_TCS_NQT_Equivalent_Questions.md`](file:///C:/Users/Lenovo/Desktop/TCS_NQT_Questions_Topicwise/07_LeetCode_TCS_NQT_Equivalent_Questions.md) | Official LeetCode problem numbers & direct TCS NQT equivalents |
 
 ---
 
